@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">EcoStay</string>
+    <string name="login">LOGIN</string>
+    <string name="solid_white_background">Solid white background</string>
+
+    <style name="FeedbackStar">
+        <item name="android:layout_width">16dp</item>
+        <item name="android:layout_height">16dp</item>
+        <item name="android:src">@drawable/ic_star</item>
+        <item name="android:tint">@color/yellow_primary</item>
+        <item name="android:layout_marginEnd">2dp</item>
+    </style>
+
+    <string name="star_filled_desc">Filled star</string>
+    <string name="star_empty_desc">Empty star</string>
+    <string name="profile_image_desc_prefix">Profile image of </string>
+
+    <style name="FeedbackStarEmpty">
+        <item name="android:layout_width">16dp</item>
+        <item name="android:layout_height">16dp</item>
+        <item name="android:src">@drawable/feedback_star_empty</item>
+        <item name="android:tint">@color/yellow_primary</item>
+        <item name="android:layout_marginEnd">2dp</item>
+    </style>
+
+
+
+    <style name="ShapeAppearanceOverlay.App.CornerSizeTenPercent" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">50%</item>
+    </style>
+
+
+    <string name="background_image_desc">Background image of the resort</string>
+
+    <string name="back_button_desc">Back button</string>
+
+
+
+
+
+        <style name="ProfileFieldDivider">
+            <item name="android:layout_width">match_parent</item>
+            <item name="android:layout_height">1dp</item>
+            <item name="android:background">#C3E0C3</item>
+        </style>
+
+
+</resources>
